@@ -1,0 +1,10 @@
+model:
+  model_name: openai/qwen2.5-coder-7b-instruct  # replace with the identifier from http://localhost:1234/v1/models
+  model_kwargs:
+    api_base: http://26.154.63.241:1234/v1
+    temperature: 0.7
+    frequency_penalty: 0.5
+  cost_tracking: ignore_errors
+  model_class: litellm_textbased
+agent:
+  step_limit: 50
